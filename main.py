@@ -6,8 +6,10 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.fsm.storage.memory import MemoryStorage
 from datetime import datetime
-# ⚠️ BOT TOKENINI SHU YERGA YOZING ⚠️
-API_TOKEN = '8521067484:AAHaRC17sijk5_dareinKvBE3FA2M6LiLpk'
+
+# ⚠️ YANGI BOT TOKENI JOYLASHTIRILDI ⚠️
+API_TOKEN = '8521067484:AAFo2WMrLQ_m7ZlzH16d7u3AI33ez0Y66-k'
+
 # Loglarni sozlash
 logging.basicConfig(level=logging.INFO)
 
